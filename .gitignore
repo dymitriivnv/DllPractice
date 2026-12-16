@@ -1,0 +1,18 @@
+# Build files
+cmake-build-debug/
+cmake-build-release/
+cmake-build-*/
+
+# CLion settings
+.idea/
+
+# Compiled files
+*.exe
+*.dll
+*.lib
+*.pdb
+*.obj
+
+# Temporary files
+*.log
+*.tmp
